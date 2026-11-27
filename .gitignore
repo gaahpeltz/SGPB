@@ -1,0 +1,11 @@
+﻿.gradle/
+.idea/
+.kotlin/
+**/build/
+local.properties
+backend/node_modules/
+backend/.env
+backend/.env.*
+!backend/.env.example
+sgpb_backup.sql
+backend/src/testarEmail.js
